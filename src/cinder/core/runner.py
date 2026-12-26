@@ -170,14 +170,19 @@ def run_batch(
         problem = _run_step(adb, device, step)
         if problem:
             adb.log.note(f"Stopped: {problem}")
+            _wait_for_save(batch.steps[:done])
             return Outcome(snapshot, done, step, problem)
     on_progress(len(batch.steps), len(batch.steps))
-    if any(step.enable is not None for step in batch.steps):
-        time.sleep(SAVE_SECONDS)
+    _wait_for_save(batch.steps)
 
     problem = _verify(adb, device, batch)
     adb.log.note(problem or f"{batch.title}: finished")
     return Outcome(snapshot, len(batch.steps), problem=problem)
+
+
+def _wait_for_save(steps: Sequence[Step]) -> None:
+    if any(step.enable is not None for step in steps):
+        time.sleep(SAVE_SECONDS)
 
 
 def _check_steps(

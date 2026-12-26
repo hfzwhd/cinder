@@ -88,6 +88,17 @@ def test_waits_until_the_tablet_has_saved(setup, monkeypatch):
     assert waits == [15]
 
 
+def test_waits_for_the_changes_before_a_failure_too(setup, tablet, monkeypatch):
+    waits = []
+    monkeypatch.setattr(runner, "SAVE_SECONDS", 15)
+    monkeypatch.setattr(runner, "time", SimpleNamespace(sleep=waits.append))
+    batch = setup.profile("minimal")
+    tablet.set(fail_on=batch.steps[2].package)
+
+    assert setup.run(batch).done == 2
+    assert waits == [15]
+
+
 def test_never_uninstalls_packages(setup, tablet):
     setup.run(setup.profile("aggressive"))
     assert not any("uninstall" in command for command in tablet["commands"])

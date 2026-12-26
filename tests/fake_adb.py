@@ -21,6 +21,7 @@ REFUSED = {
     "com.amazon.device.metrics",
     "com.amazon.kindle.kso",
     "com.amazon.tv.launcher",
+    "com.amazon.venezia",
     "com.fireos.usagestats.proxy",
 }
 SERIAL = "FAKESERIAL"

@@ -49,11 +49,9 @@
       "id": "com.amazon.venezia",
       "label": "Amazon Appstore",
       "category": "Store",
-      "profiles": [
-        "aggressive"
-      ],
-      "protected": false,
-      "note": "No new apps or app updates from Amazon"
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS doesn't let it be turned off"
     },
     {
       "id": "com.amazon.windowshop",
