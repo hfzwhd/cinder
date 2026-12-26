@@ -1,9 +1,10 @@
 from dataclasses import replace
+from types import SimpleNamespace
 
 import pytest
 from conftest import DATA
 
-from cinder.core import play
+from cinder.core import play, runner
 from cinder.core.apk import Apk
 from cinder.core.device import read_device
 from cinder.core.packages import differences, load_data, read_states
@@ -75,6 +76,16 @@ def test_runs_exactly_the_previewed_commands_after_the_snapshot(setup, tablet):
     ]
     assert batch.steps[0].command.startswith("adb shell pm disable-user --user 0 com.")
     assert all(outcome.snapshot.packages.values())  # saved before the changes
+
+
+def test_waits_until_the_tablet_has_saved(setup, monkeypatch):
+    waits = []
+    monkeypatch.setattr(runner, "SAVE_SECONDS", 15)
+    clock = SimpleNamespace(sleep=waits.append)
+    monkeypatch.setattr(runner, "time", clock)
+
+    assert setup.run(setup.profile("minimal")).succeeded
+    assert waits == [15]
 
 
 def test_never_uninstalls_packages(setup, tablet):

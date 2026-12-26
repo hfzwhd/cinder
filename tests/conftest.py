@@ -9,6 +9,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 import fake_adb
 
+from cinder.core import runner
 from cinder.core.adb import Adb, find_adb
 from cinder.core.log import CommandLog
 
@@ -52,6 +53,7 @@ def tablet(tmp_path, monkeypatch):
     monkeypatch.setenv("PATH", str(folder), prepend=":")
     monkeypatch.setenv("FAKE_TABLET", str(tmp_path / "tablet.json"))
     monkeypatch.setenv("ANDROID_ADB_SERVER_PORT", "1")  # nothing listens there
+    monkeypatch.setattr(runner, "SAVE_SECONDS", 0)
     return Tablet(tmp_path / "tablet.json")
 
 

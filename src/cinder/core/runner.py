@@ -4,6 +4,7 @@ Every change goes through run_batch, so none can skip the safety rules.
 """
 
 import re
+import time
 from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass
 
@@ -25,6 +26,10 @@ from cinder.core.settings import MANAGED, read_settings, settings_differences
 from cinder.core.snapshots import Snapshot, SnapshotError, SnapshotStore
 
 INSTALL_TIMEOUT_SECONDS = 600
+
+# Android keeps package changes in memory and only saves them about 10 seconds
+# later. A restart before that can lose them.
+SAVE_SECONDS = 15
 
 
 class BatchRefused(Exception):
@@ -167,6 +172,8 @@ def run_batch(
             adb.log.note(f"Stopped: {problem}")
             return Outcome(snapshot, done, step, problem)
     on_progress(len(batch.steps), len(batch.steps))
+    if any(step.enable is not None for step in batch.steps):
+        time.sleep(SAVE_SECONDS)
 
     problem = _verify(adb, device, batch)
     adb.log.note(problem or f"{batch.title}: finished")

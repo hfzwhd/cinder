@@ -64,7 +64,8 @@ adb shell settings delete global private_dns_mode
 adb shell settings delete global private_dns_specifier
 ```
 
-Then restart the tablet with `adb reboot`.
+Wait 15 seconds, so that the tablet can save the changes. Then restart it with
+`adb reboot`.
 
 If the screen doesn't work, `adb` usually still does, as long as this computer
 was allowed before. If `adb` doesn't work either, a factory reset turns all the

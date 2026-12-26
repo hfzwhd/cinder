@@ -29,13 +29,9 @@
       "id": "com.amazon.kindle.kso",
       "label": "Special Offers",
       "category": "Store",
-      "profiles": [
-        "minimal",
-        "balanced",
-        "aggressive"
-      ],
-      "protected": false,
-      "note": "Lock screen ads and offers stop"
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS doesn't let it be turned off"
     },
     {
       "id": "com.amazon.kor.demo",
@@ -202,12 +198,9 @@
       "id": "com.amazon.tv.launcher",
       "label": "Fire TV Launcher",
       "category": "Media",
-      "profiles": [
-        "balanced",
-        "aggressive"
-      ],
-      "protected": false,
-      "note": "The TV section on the home screen stops"
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS doesn't let it be turned off"
     },
     {
       "id": "com.amazon.tv.ottssocompanionapp",
@@ -433,13 +426,9 @@
       "id": "com.amazon.client.metrics",
       "label": "Usage Metrics",
       "category": "Telemetry",
-      "profiles": [
-        "minimal",
-        "balanced",
-        "aggressive"
-      ],
-      "protected": false,
-      "note": "Usage reports to Amazon stop"
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS doesn't let it be turned off"
     },
     {
       "id": "com.amazon.client.metrics.api",
@@ -453,25 +442,17 @@
       "id": "com.amazon.device.crashmanager",
       "label": "Crash Reports",
       "category": "Telemetry",
-      "profiles": [
-        "minimal",
-        "balanced",
-        "aggressive"
-      ],
-      "protected": false,
-      "note": "Crash reports are no longer sent to Amazon"
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS doesn't let it be turned off"
     },
     {
       "id": "com.amazon.device.logmanager",
       "label": "Log Upload",
       "category": "Telemetry",
-      "profiles": [
-        "minimal",
-        "balanced",
-        "aggressive"
-      ],
-      "protected": false,
-      "note": "Device logs are no longer sent to Amazon"
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS doesn't let it be turned off"
     },
     {
       "id": "com.amazon.device.metrics",
@@ -528,13 +509,9 @@
       "id": "com.fireos.usagestats.proxy",
       "label": "App Usage Sharing",
       "category": "Telemetry",
-      "profiles": [
-        "minimal",
-        "balanced",
-        "aggressive"
-      ],
-      "protected": false,
-      "note": "App usage is no longer shared with Amazon services"
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS doesn't let it be turned off"
     },
     {
       "id": "com.amazon.accessorynotifier",
@@ -612,12 +589,9 @@
       "id": "com.amazon.csapp",
       "label": "Amazon Help",
       "category": "System",
-      "profiles": [
-        "balanced",
-        "aggressive"
-      ],
-      "protected": false,
-      "note": "The Help app is gone"
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS doesn't let it be turned off"
     },
     {
       "id": "com.amazon.device.backup",

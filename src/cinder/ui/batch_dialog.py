@@ -58,7 +58,9 @@ class BatchDialog(Adw.Dialog):
     def _show_progress(self, done: int, total: int) -> None:
         self.progress.set_fraction(done / total)
         self.progress_label.set_label(
-            f"Command {done + 1} of {total}" if done < total else "Checking the tablet…"
+            f"Command {done + 1} of {total}"
+            if done < total
+            else "Waiting for the tablet to save…"
         )
 
     def _finished(self, outcome: Outcome) -> None:

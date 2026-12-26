@@ -13,7 +13,16 @@ from pathlib import Path
 
 RECORDED = Path(__file__).parent / "recorded"
 # Fire OS 7.3.3.1 on the real tablet didn't let these be turned off.
-REFUSED = {"com.amazon.device.metrics"}
+REFUSED = {
+    "com.amazon.client.metrics",
+    "com.amazon.csapp",
+    "com.amazon.device.crashmanager",
+    "com.amazon.device.logmanager",
+    "com.amazon.device.metrics",
+    "com.amazon.kindle.kso",
+    "com.amazon.tv.launcher",
+    "com.fireos.usagestats.proxy",
+}
 SERIAL = "FAKESERIAL"
 
 
