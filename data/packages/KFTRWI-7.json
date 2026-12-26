@@ -1,0 +1,1807 @@
+{
+  "model": "KFTRWI",
+  "fire_os": "7",
+  "packages": [
+    {
+      "id": "com.amazon.android.marketplace",
+      "label": "Amazon Marketplace",
+      "category": "Store",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Shopping links in Amazon apps may stop working"
+    },
+    {
+      "id": "com.amazon.device.sale.service",
+      "label": "Device Sale Service",
+      "category": "Store",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Offers to buy or upgrade devices stop"
+    },
+    {
+      "id": "com.amazon.kindle.kso",
+      "label": "Special Offers",
+      "category": "Store",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Lock screen ads and offers stop"
+    },
+    {
+      "id": "com.amazon.kor.demo",
+      "label": "Retail Demo",
+      "category": "Store",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The shop display mode stops working"
+    },
+    {
+      "id": "com.amazon.venezia",
+      "label": "Amazon Appstore",
+      "category": "Store",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "No new apps or app updates from Amazon"
+    },
+    {
+      "id": "com.amazon.windowshop",
+      "label": "Amazon Shopping",
+      "category": "Store",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The Amazon Shopping app is gone"
+    },
+    {
+      "id": "com.amazon.ags.app",
+      "label": "Amazon GameCircle",
+      "category": "Media",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Game scores and saves through Amazon stop"
+    },
+    {
+      "id": "com.amazon.avod",
+      "label": "Prime Video",
+      "category": "Media",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The Prime Video app is gone"
+    },
+    {
+      "id": "com.amazon.cloud9",
+      "label": "Silk Browser",
+      "category": "Media",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Web links need another browser to open"
+    },
+    {
+      "id": "com.amazon.cloud9.contentservice",
+      "label": "Silk Content Service",
+      "category": "Media",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Only the Silk browser uses it"
+    },
+    {
+      "id": "com.amazon.cloud9.kids",
+      "label": "Silk for Kids",
+      "category": "Media",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The web browser in child profiles is gone"
+    },
+    {
+      "id": "com.amazon.cloud9.systembrowserprovider",
+      "label": "Silk Browser Provider",
+      "category": "Media",
+      "profiles": [],
+      "protected": false,
+      "note": "Apps that show Silk pages may stop working"
+    },
+    {
+      "id": "com.amazon.firespotlight",
+      "label": "Fire Spotlight",
+      "category": "Media",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Suggested apps and content stop"
+    },
+    {
+      "id": "com.amazon.imdb.tv.mobile.app",
+      "label": "Freevee",
+      "category": "Media",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The Freevee video app is gone"
+    },
+    {
+      "id": "com.amazon.kindle",
+      "label": "Kindle",
+      "category": "Media",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Kindle books can't be opened"
+    },
+    {
+      "id": "com.amazon.mp3",
+      "label": "Amazon Music",
+      "category": "Media",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The Amazon Music app is gone"
+    },
+    {
+      "id": "com.amazon.photos",
+      "label": "Amazon Photos",
+      "category": "Media",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Photos and backups to Amazon Photos stop"
+    },
+    {
+      "id": "com.amazon.tahoe",
+      "label": "Amazon Kids",
+      "category": "Media",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Child profiles stop working"
+    },
+    {
+      "id": "com.amazon.tv.launcher",
+      "label": "Fire TV Launcher",
+      "category": "Media",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The TV section on the home screen stops"
+    },
+    {
+      "id": "com.amazon.tv.ottssocompanionapp",
+      "label": "TV Sign-in Helper",
+      "category": "Media",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "One sign-in for TV apps stops working"
+    },
+    {
+      "id": "com.amazon.weather",
+      "label": "Weather",
+      "category": "Media",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The Weather app and its home screen forecast stop"
+    },
+    {
+      "id": "com.android.calculator2",
+      "label": "Calculator",
+      "category": "Media",
+      "profiles": [],
+      "protected": false,
+      "note": "The Calculator app is gone"
+    },
+    {
+      "id": "com.android.calendar",
+      "label": "Calendar",
+      "category": "Media",
+      "profiles": [],
+      "protected": false,
+      "note": "The Calendar app is gone"
+    },
+    {
+      "id": "com.android.camera2",
+      "label": "Camera",
+      "category": "Media",
+      "profiles": [],
+      "protected": false,
+      "note": "Apps that ask for a photo can't take one"
+    },
+    {
+      "id": "com.android.contacts",
+      "label": "Contacts",
+      "category": "Media",
+      "profiles": [],
+      "protected": false,
+      "note": "The Contacts app is gone"
+    },
+    {
+      "id": "com.android.deskclock",
+      "label": "Clock",
+      "category": "Media",
+      "profiles": [],
+      "protected": false,
+      "note": "Alarms and timers stop"
+    },
+    {
+      "id": "com.android.email",
+      "label": "Email",
+      "category": "Media",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The Email app is gone"
+    },
+    {
+      "id": "com.android.gallery3d",
+      "label": "Gallery",
+      "category": "Media",
+      "profiles": [],
+      "protected": false,
+      "note": "Apps that pick or crop pictures may stop working"
+    },
+    {
+      "id": "com.android.music",
+      "label": "Music Player",
+      "category": "Media",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The basic music player is gone"
+    },
+    {
+      "id": "com.android.musicfx",
+      "label": "Music Effects",
+      "category": "Media",
+      "profiles": [],
+      "protected": false,
+      "note": "Equaliser settings are gone"
+    },
+    {
+      "id": "com.android.protips",
+      "label": "Home Screen Tips",
+      "category": "Media",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The tips widget is gone"
+    },
+    {
+      "id": "com.android.quicksearchbox",
+      "label": "Search Box",
+      "category": "Media",
+      "profiles": [],
+      "protected": false,
+      "note": "The search box may stop working"
+    },
+    {
+      "id": "com.audible.application.kindle",
+      "label": "Audible",
+      "category": "Media",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The Audible app is gone"
+    },
+    {
+      "id": "com.dolby.daxservice",
+      "label": "Dolby Audio",
+      "category": "Media",
+      "profiles": [],
+      "protected": false,
+      "note": "Sound may be quieter or flatter"
+    },
+    {
+      "id": "com.kingsoft.office.amz",
+      "label": "WPS Office",
+      "category": "Media",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Office files need another app to open"
+    },
+    {
+      "id": "amazon.speech.davs.davcservice",
+      "label": "Alexa Voice Updates",
+      "category": "Alexa",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Wake word updates stop"
+    },
+    {
+      "id": "amazon.speech.sim",
+      "label": "Alexa Voice Service",
+      "category": "Alexa",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Alexa stops listening and answering"
+    },
+    {
+      "id": "com.amazon.aca",
+      "label": "Alexa Cards",
+      "category": "Alexa",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Alexa can't show its answers on screen"
+    },
+    {
+      "id": "com.amazon.alexa.multimodal.gemini",
+      "label": "Alexa Show Mode",
+      "category": "Alexa",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Alexa's full-screen display stops"
+    },
+    {
+      "id": "com.amazon.comms.kids",
+      "label": "Alexa Calling for Kids",
+      "category": "Alexa",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Calls in child profiles stop"
+    },
+    {
+      "id": "com.amazon.dee.app",
+      "label": "Alexa App",
+      "category": "Alexa",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The Alexa app is gone"
+    },
+    {
+      "id": "com.amazon.advertisingidsettings",
+      "label": "Advertising ID Settings",
+      "category": "Telemetry",
+      "profiles": [],
+      "protected": false,
+      "note": "You can't reset or limit the advertising ID"
+    },
+    {
+      "id": "com.amazon.client.metrics",
+      "label": "Usage Metrics",
+      "category": "Telemetry",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Usage reports to Amazon stop"
+    },
+    {
+      "id": "com.amazon.client.metrics.api",
+      "label": "Metrics Library",
+      "category": "Telemetry",
+      "profiles": [],
+      "protected": false,
+      "note": "Amazon apps that load it may crash"
+    },
+    {
+      "id": "com.amazon.device.crashmanager",
+      "label": "Crash Reports",
+      "category": "Telemetry",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Crash reports are no longer sent to Amazon"
+    },
+    {
+      "id": "com.amazon.device.logmanager",
+      "label": "Log Upload",
+      "category": "Telemetry",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Device logs are no longer sent to Amazon"
+    },
+    {
+      "id": "com.amazon.device.metrics",
+      "label": "Device Metrics",
+      "category": "Telemetry",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Device reports to Amazon stop"
+    },
+    {
+      "id": "com.amazon.dp.logger",
+      "label": "Logger",
+      "category": "Telemetry",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Service logs are no longer collected"
+    },
+    {
+      "id": "com.amazon.hybridadidservice",
+      "label": "Advertising ID Service",
+      "category": "Telemetry",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Apps may show less relevant ads"
+    },
+    {
+      "id": "com.amazon.minerva.client.api",
+      "label": "Minerva Metrics Library",
+      "category": "Telemetry",
+      "profiles": [],
+      "protected": false,
+      "note": "Amazon apps that load it may crash"
+    },
+    {
+      "id": "com.amazon.wirelessmetrics.service",
+      "label": "Wi-Fi Metrics",
+      "category": "Telemetry",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Wi-Fi reports to Amazon stop"
+    },
+    {
+      "id": "com.fireos.usagestats.proxy",
+      "label": "App Usage Sharing",
+      "category": "Telemetry",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "App usage is no longer shared with Amazon services"
+    },
+    {
+      "id": "com.amazon.accessorynotifier",
+      "label": "Accessory Notices",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Messages about accessories stop"
+    },
+    {
+      "id": "com.amazon.adep",
+      "label": "ADEP",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.afe.app",
+      "label": "AFE",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.alta.h2clientservice",
+      "label": "Household Service",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Switching profiles may stop"
+    },
+    {
+      "id": "com.amazon.appaccesskeyprovider",
+      "label": "App Access Keys",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.bioscope",
+      "label": "Bioscope",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.cardinal",
+      "label": "Cardinal",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.communication.discovery",
+      "label": "Device Discovery",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Finding other Amazon devices may stop"
+    },
+    {
+      "id": "com.amazon.connectivitydiag",
+      "label": "Connection Check",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Wi-Fi troubleshooting stops"
+    },
+    {
+      "id": "com.amazon.csapp",
+      "label": "Amazon Help",
+      "category": "System",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "The Help app is gone"
+    },
+    {
+      "id": "com.amazon.device.backup",
+      "label": "Device Backup",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Backups to Amazon stop"
+    },
+    {
+      "id": "com.amazon.device.messaging",
+      "label": "Amazon Push Messages",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Notifications from Appstore apps stop"
+    },
+    {
+      "id": "com.amazon.device.software.ota",
+      "label": "System Updates",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Fire OS and security updates stop"
+    },
+    {
+      "id": "com.amazon.device.software.ota.override",
+      "label": "System Update Override",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Fire OS updates may stop"
+    },
+    {
+      "id": "com.amazon.diode",
+      "label": "Diode",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.dp.contacts",
+      "label": "Amazon Contacts Sync",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Contacts no longer sync with Amazon"
+    },
+    {
+      "id": "com.amazon.dp.fbcontacts",
+      "label": "Facebook Contacts",
+      "category": "System",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Facebook contacts no longer sync"
+    },
+    {
+      "id": "com.amazon.dpcclient",
+      "label": "DPC Client",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.fireos.cirruscloud",
+      "label": "Cirrus Cloud",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.h2settingsfortablet",
+      "label": "Household Profiles",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Adding or changing profiles stops"
+    },
+    {
+      "id": "com.amazon.hedwig",
+      "label": "Hedwig",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.hourglass",
+      "label": "Hourglass",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.iris",
+      "label": "Iris",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.kindle.otter.oobe.forced.ota",
+      "label": "Setup Updates",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Updates during first setup stop"
+    },
+    {
+      "id": "com.amazon.kindle.rdmdeviceadmin",
+      "label": "Remote Device Management",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Find Your Tablet may stop"
+    },
+    {
+      "id": "com.amazon.kindle.starsight",
+      "label": "Starsight",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.kindle.unifiedSearch",
+      "label": "Search",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Search from the home screen stops"
+    },
+    {
+      "id": "com.amazon.kindleautomatictimezone",
+      "label": "Automatic Time Zone",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "The time zone no longer sets itself"
+    },
+    {
+      "id": "com.amazon.legalsettings",
+      "label": "Legal Notices",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Legal pages in Settings are gone"
+    },
+    {
+      "id": "com.amazon.logan",
+      "label": "Logan",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.media.session.monitor",
+      "label": "Media Session Monitor",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.neodelegate",
+      "label": "Neo Delegate",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.neopactservice",
+      "label": "Neo Pact Service",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.ods.kindleconnect",
+      "label": "Amazon Screen Sharing",
+      "category": "System",
+      "profiles": [
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Amazon support can't see your screen"
+    },
+    {
+      "id": "com.amazon.parentalcontrols",
+      "label": "Parental Controls",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Parental limits stop"
+    },
+    {
+      "id": "com.amazon.platform.fdrw",
+      "label": "Platform FDRW",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.recess",
+      "label": "Recess",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.securitysyncclient",
+      "label": "Security Sync",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.settings.systemupdates",
+      "label": "System Update Settings",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "The update page in Settings is gone"
+    },
+    {
+      "id": "com.amazon.sharingservice.android.client.proxy",
+      "label": "Sharing Service",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Sharing through Amazon apps may stop"
+    },
+    {
+      "id": "com.amazon.shpm",
+      "label": "SHPM",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.sneakpeek",
+      "label": "Sneak Peek",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.speakscreen",
+      "label": "Speak Screen",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Reading the screen aloud stops"
+    },
+    {
+      "id": "com.amazon.ssmsys",
+      "label": "SSMSys",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.storagemanager",
+      "label": "Amazon Storage Manager",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Storage clean-up may stop"
+    },
+    {
+      "id": "com.amazon.switchaccess.root",
+      "label": "Switch Access",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Control with accessibility switches stops"
+    },
+    {
+      "id": "com.amazon.wallpaper",
+      "label": "Amazon Wallpapers",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Choosing a wallpaper may stop"
+    },
+    {
+      "id": "com.amazon.webapp",
+      "label": "Web App Support",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.amazon.whisperlink.activityview.android",
+      "label": "Whisperlink Screens",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Sending screens to other Amazon devices stops"
+    },
+    {
+      "id": "com.amazon.whisperlink.core.android",
+      "label": "Whisperlink",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Finding Fire TV and Echo devices stops"
+    },
+    {
+      "id": "com.amazon.whisperplay.contracts",
+      "label": "Whisperplay Library",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Amazon apps that load it may crash"
+    },
+    {
+      "id": "com.amazon.wifilocker",
+      "label": "Wi-Fi Password Sync",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Wi-Fi passwords no longer sync with Amazon"
+    },
+    {
+      "id": "com.android.backupconfirm",
+      "label": "Backup Confirmation",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Backup over a computer stops"
+    },
+    {
+      "id": "com.android.bips",
+      "label": "Built-in Printing",
+      "category": "System",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Printing without a printer app stops"
+    },
+    {
+      "id": "com.android.bluetoothmidiservice",
+      "label": "Bluetooth MIDI",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Bluetooth music instruments stop"
+    },
+    {
+      "id": "com.android.bookmarkprovider",
+      "label": "Old Bookmarks Store",
+      "category": "System",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Nothing current uses it"
+    },
+    {
+      "id": "com.android.calllogbackup",
+      "label": "Call Log Backup",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "The call log is not backed up"
+    },
+    {
+      "id": "com.android.carrierconfig",
+      "label": "Mobile Network Settings",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Not used on a Wi-Fi tablet"
+    },
+    {
+      "id": "com.android.companiondevicemanager",
+      "label": "Companion Devices",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Pairing watches through apps stops"
+    },
+    {
+      "id": "com.android.cts.ctsshim",
+      "label": "Test Shim",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Only used by Android's own tests"
+    },
+    {
+      "id": "com.android.cts.priv.ctsshim",
+      "label": "Test Shim (Privileged)",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Only used by Android's own tests"
+    },
+    {
+      "id": "com.android.htmlviewer",
+      "label": "HTML Viewer",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Saved web pages need another app to open"
+    },
+    {
+      "id": "com.android.internal.display.cutout.emulation.corner",
+      "label": "Cutout Test: Corner",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Only used by developers"
+    },
+    {
+      "id": "com.android.internal.display.cutout.emulation.double",
+      "label": "Cutout Test: Double",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Only used by developers"
+    },
+    {
+      "id": "com.android.internal.display.cutout.emulation.tall",
+      "label": "Cutout Test: Tall",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Only used by developers"
+    },
+    {
+      "id": "com.android.launcher3",
+      "label": "Android Launcher",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "The unused Android home screen is gone"
+    },
+    {
+      "id": "com.android.location.fused",
+      "label": "Fused Location",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Location stops"
+    },
+    {
+      "id": "com.android.managedprovisioning",
+      "label": "Work Profile Setup",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Work profiles can't be set up"
+    },
+    {
+      "id": "com.android.printservice.recommendation",
+      "label": "Printer Suggestions",
+      "category": "System",
+      "profiles": [
+        "minimal",
+        "balanced",
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Suggestions for printer apps stop"
+    },
+    {
+      "id": "com.android.printspooler",
+      "label": "Print Service",
+      "category": "System",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Printing stops"
+    },
+    {
+      "id": "com.android.providers.calendar",
+      "label": "Calendar Storage",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Calendar events are unavailable to apps"
+    },
+    {
+      "id": "com.android.se",
+      "label": "Secure Element",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Not used without a secure chip"
+    },
+    {
+      "id": "com.android.settings.intelligence",
+      "label": "Settings Search",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Search in Settings stops"
+    },
+    {
+      "id": "com.android.sharedstoragebackup",
+      "label": "Storage Backup",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Backups of shared files stop"
+    },
+    {
+      "id": "com.android.smspush",
+      "label": "SMS Push",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Not used on a Wi-Fi tablet"
+    },
+    {
+      "id": "com.android.statementservice",
+      "label": "Link Checker",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Web links may not open in their apps"
+    },
+    {
+      "id": "com.android.storagemanager",
+      "label": "Storage Manager",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Automatic storage clean-up stops"
+    },
+    {
+      "id": "com.android.systemui.theme.dark",
+      "label": "Dark Theme Overlay",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "The dark system theme may stop"
+    },
+    {
+      "id": "com.android.wallpaper",
+      "label": "Android Wallpapers",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Choosing a wallpaper may stop"
+    },
+    {
+      "id": "com.android.wallpaper.livepicker",
+      "label": "Live Wallpaper Picker",
+      "category": "System",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Live wallpapers can't be chosen"
+    },
+    {
+      "id": "com.android.wallpaperbackup",
+      "label": "Wallpaper Backup",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "The wallpaper is not backed up"
+    },
+    {
+      "id": "com.android.wallpapercropper",
+      "label": "Wallpaper Cropper",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Setting a photo as wallpaper may stop"
+    },
+    {
+      "id": "com.android.wallpaperpicker",
+      "label": "Wallpaper Picker",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Choosing a wallpaper may stop"
+    },
+    {
+      "id": "com.fireos.arcus.proxy",
+      "label": "Arcus Remote Settings",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Purpose not confirmed, so no profile turns it off"
+    },
+    {
+      "id": "com.here.odnp.service",
+      "label": "Network Location",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Location from Wi-Fi stops"
+    },
+    {
+      "id": "com.ivona.orchestrator",
+      "label": "Speech Voices Manager",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Text to speech may stop"
+    },
+    {
+      "id": "com.ivona.tts.oem",
+      "label": "Speech Voices",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "Text to speech may stop"
+    },
+    {
+      "id": "com.svox.pico",
+      "label": "Pico Speech",
+      "category": "System",
+      "profiles": [],
+      "protected": false,
+      "note": "The backup speech voice is gone"
+    },
+    {
+      "id": "jp.co.omronsoft.iwnnime.languagepack.kokr_az",
+      "label": "Korean Keyboard Pack",
+      "category": "System",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Typing in Korean stops"
+    },
+    {
+      "id": "jp.co.omronsoft.iwnnime.languagepack.zhcn_az",
+      "label": "Chinese Keyboard Pack (Simplified)",
+      "category": "System",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Typing in Simplified Chinese stops"
+    },
+    {
+      "id": "jp.co.omronsoft.iwnnime.languagepack.zhtw_az",
+      "label": "Chinese Keyboard Pack (Traditional)",
+      "category": "System",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Typing in Traditional Chinese stops"
+    },
+    {
+      "id": "jp.co.omronsoft.iwnnime.mlaz",
+      "label": "Japanese Keyboard",
+      "category": "System",
+      "profiles": [
+        "aggressive"
+      ],
+      "protected": false,
+      "note": "Typing in Japanese stops"
+    },
+    {
+      "id": "amazon.fireos",
+      "label": "Fire OS Framework",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "amazon.jackson19",
+      "label": "Jackson Library",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "android",
+      "label": "Android System",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "android.amazon.perm",
+      "label": "Fire OS Permissions",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "android.ext.services",
+      "label": "Android Services Library",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "android.ext.shared",
+      "label": "Android Shared Library",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.amazon.android.devicemodelinfo.resources",
+      "label": "Device Model Info",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.application.compatibility.enforcer",
+      "label": "App Compatibility",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.application.compatibility.enforcer.sdk.library",
+      "label": "App Compatibility Library",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.appverification",
+      "label": "App Verification",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.dcp",
+      "label": "Amazon Device Client",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.dcp.contracts.framework.library",
+      "label": "Device Client Framework",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.dcp.contracts.library",
+      "label": "Device Client Library",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.dcpms.client",
+      "label": "Device Client Messages",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.dcpms.fos.service",
+      "label": "Device Client Service",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.device.backup.sdk.internal.library",
+      "label": "Device Backup Library",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.device.messaging.sdk.internal.library",
+      "label": "Push Messages Internal Library",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.device.messaging.sdk.library",
+      "label": "Push Messages Library",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.device.settings",
+      "label": "Device Settings",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.device.settings.sdk.internal.library",
+      "label": "Device Settings Library",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.device.sync",
+      "label": "Device Sync",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.device.sync.sdk.internal",
+      "label": "Device Sync Library",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.fireinputdevices",
+      "label": "Fire Input Devices",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.firelauncher",
+      "label": "Fire Launcher",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.frameworksettings",
+      "label": "Framework Settings",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.identity.auth.device.authorization",
+      "label": "Amazon Sign-in",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.imp",
+      "label": "Identity Platform",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.kindle.otter.oobe",
+      "label": "First Setup",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.platform",
+      "label": "Amazon Platform",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.pm",
+      "label": "Amazon Package Manager",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.providers.contentsupport",
+      "label": "Content Support",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.redstone",
+      "label": "Fire Keyboard",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.settings",
+      "label": "Amazon Settings",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.amazon.sync.provider.ipc",
+      "label": "Sync Provider",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.sync.service",
+      "label": "Sync Service",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.tcomm",
+      "label": "Amazon Connection Service",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.tcomm.client",
+      "label": "Amazon Connection Client",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.tcomm.jackson",
+      "label": "Amazon Connection Library",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Your Amazon sign-in depends on it"
+    },
+    {
+      "id": "com.amazon.webview.chromium",
+      "label": "Web View",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS can't work without it"
+    },
+    {
+      "id": "com.android.bluetooth",
+      "label": "Bluetooth",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.captiveportallogin",
+      "label": "Wi-Fi Sign-in",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.certinstaller",
+      "label": "Certificate Installer",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.defcontainer",
+      "label": "Package Access Helper",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.documentsui",
+      "label": "Files Picker",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.externalstorage",
+      "label": "External Storage",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.keychain",
+      "label": "Key Chain",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.mtp",
+      "label": "USB File Transfer",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.onetimeinitializer",
+      "label": "One Time Setup",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.packageinstaller",
+      "label": "Package Installer",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.pacprocessor",
+      "label": "Proxy Settings",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.providers.contacts",
+      "label": "Contacts Storage",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.providers.downloads",
+      "label": "Download Manager",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.providers.downloads.ui",
+      "label": "Downloads",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.providers.media",
+      "label": "Media Storage",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.providers.settings",
+      "label": "Settings Storage",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.providers.telephony",
+      "label": "Phone Storage",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.providers.userdictionary",
+      "label": "User Dictionary",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.proxyhandler",
+      "label": "Proxy Handler",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.settings",
+      "label": "Settings",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.shell",
+      "label": "Shell",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.systemui",
+      "label": "System UI",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    },
+    {
+      "id": "com.android.vpndialogs",
+      "label": "VPN Dialogs",
+      "category": "System",
+      "profiles": [],
+      "protected": true,
+      "note": "Android can't work without it"
+    }
+  ]
+}
