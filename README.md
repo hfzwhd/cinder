@@ -19,10 +19,10 @@ creative-coding library.
   Restore puts it back with one click.
 - **Preview:** you see the exact `adb` commands before they run. If one fails,
   Cinder stops there and offers to restore. Everything goes into a log.
-- **Google Play:** Cinder installs the four files that you download, in the
-  right order, and only if Google signed them. *This isn't usable yet: Google's
-  certificate fingerprints still have to be recorded from a phone that came with
-  Google Play.*
+- **Google Play:** Cinder links to the right version of each of the four files on
+  APKMirror. You download them there and add them, and Cinder installs them in the
+  right order, but only if Google signed them. Where the certificate fingerprint
+  comes from is in [`data/play-signers.json`](data/play-signers.json).
 - **Private DNS:** send the tablet's name lookups to a server that you choose.
 
 ## Install

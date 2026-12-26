@@ -1,9 +1,23 @@
 {
-  "source": "Not recorded yet. Run tools/record-play-signers.py with a phone that came with Google Play.",
+  "sources": [
+    "APKMirror's page for each file that Cinder links to, read on 2026-12-26: this SHA-256, and SHA-1 38918a453d07199354f8b19af05ec6562ced5788.",
+    "com.google.android.gms: Exodus Privacy report 2499, on a copy from Google Play, has the same SHA-1. https://reports.exodus-privacy.eu.org/en/reports/2499/",
+    "com.google.android.gsf: Privacy Guides' Verified Apps, checked on a Galaxy phone. https://github.com/privacyguides/verified-apps/issues/1039",
+    "com.android.vending: Privacy Guides' Verified Apps. https://github.com/privacyguides/verified-apps/issues/8941",
+    "com.google.android.gsf.login: no second source for this package. It shares a user ID with com.google.android.gsf, which Android only allows with the same signature."
+  ],
   "signers": {
-    "com.google.android.gsf.login": [],
-    "com.google.android.gsf": [],
-    "com.google.android.gms": [],
-    "com.android.vending": []
+    "com.google.android.gsf.login": [
+      "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83"
+    ],
+    "com.google.android.gsf": [
+      "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83"
+    ],
+    "com.google.android.gms": [
+      "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83"
+    ],
+    "com.android.vending": [
+      "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83"
+    ]
   }
 }

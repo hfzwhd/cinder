@@ -55,7 +55,10 @@ def main() -> None:
     # Services Framework, which Android only allows with the same signature.
     signers[ACCOUNT_MANAGER] = signers[FRAMEWORK]
 
-    result = {"source": f"Read from a {prop['ro.product.model']}", "signers": signers}
+    result = {
+        "sources": [f"Read from a {prop['ro.product.model']}"],
+        "signers": signers,
+    }
     target = ROOT / "data" / "play-signers.json"
     target.write_text(json.dumps(result, indent=2) + "\n")
     print(f"Wrote {target}")

@@ -21,31 +21,38 @@ class PlayPackage:
     page: str
 
 
-# In the order that they have to be installed.
+# In the order that they have to be installed. APKMirror puts a bot check in front
+# of its files, so each page is the closest that Cinder can link to. These work on
+# Android 9 with arm64, and Google Play updates itself later.
 PLAY_PACKAGES = (
     PlayPackage(
         "com.google.android.gsf.login",
         "Google Account Manager",
-        "The newest version",
-        f"{_APKMIRROR}/google-account-manager/",
+        "Version 7.1.2",
+        f"{_APKMIRROR}/google-account-manager/google-account-manager-7-1-2-release/"
+        "google-account-manager-7-1-2-android-apk-download/",
     ),
     PlayPackage(
         "com.google.android.gsf",
         "Google Services Framework",
-        "Version 9, for Android 9",
-        f"{_APKMIRROR}/google-services-framework/",
+        "Version 9-4832352",
+        f"{_APKMIRROR}/google-services-framework/"
+        "google-services-framework-9-4832352-release/"
+        "google-services-framework-9-4832352-android-apk-download/",
     ),
     PlayPackage(
         "com.google.android.gms",
         "Google Play services",
-        "The newest arm64-v8a version for Android 9, not a beta",
-        f"{_APKMIRROR}/google-play-services/",
+        "Version 26.49.65 (100400)",
+        f"{_APKMIRROR}/google-play-services/google-play-services-26-49-65-release/"
+        "google-play-services-26-49-65-100400-1044527986-android-apk-download/",
     ),
     PlayPackage(
         "com.android.vending",
         "Google Play Store",
-        "The newest version, not a beta",
-        f"{_APKMIRROR}/google-play-store/",
+        "Version 55.1.15",
+        f"{_APKMIRROR}/google-play-store/google-play-store-55-1-15-release/"
+        "google-play-store-55-1-15-24-0-pr-1047245551-5-android-apk-download/",
     ),
 )
 PLAY_IDS = tuple(package.id for package in PLAY_PACKAGES)

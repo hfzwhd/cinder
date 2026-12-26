@@ -1,4 +1,3 @@
-import json
 import zipfile
 
 import apks
@@ -109,7 +108,5 @@ def test_play_files_are_copied_then_installed_in_order(tmp_path):
 
 
 def test_shipped_signers_file():
-    path = DATA.parent / "play-signers.json"
-    signers = load_signers(path)
-    recorded = json.loads(path.read_text())["signers"]
-    assert signers_known(signers) == all(recorded.values())
+    signers = load_signers(DATA.parent / "play-signers.json")
+    assert signers_known(signers)

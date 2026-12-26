@@ -173,9 +173,12 @@ def test_private_dns(app, tablet):
 
 def test_play_is_off_without_fingerprints(app):
     page = app.page("apps")
-    if any(not page._signers[p] for p in PLAY_IDS):
-        assert not page.add_button.get_sensitive()
-        assert not page.install_button.get_sensitive()
+    assert page.add_button.get_sensitive()
+
+    page._signers[PLAY_IDS[0]] = frozenset()
+    page._show_play()
+    assert not page.add_button.get_sensitive()
+    assert not page.install_button.get_sensitive()
 
 
 def test_play_install_and_remove(app, tablet, tmp_path):
