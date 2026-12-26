@@ -1,6 +1,7 @@
 import json
 from dataclasses import replace
 
+import fake_adb
 import pytest
 from conftest import DATA
 
@@ -9,6 +10,7 @@ from cinder.core.device import read_device
 from cinder.core.packages import (
     ALWAYS_PROTECTED,
     CATEGORIES,
+    PROFILES,
     DataError,
     PackageStates,
     differences,
@@ -119,3 +121,8 @@ def test_differences():
     wanted = {"a": True, "b": False, "c": True, "gone": True}
     current = {"a": False, "b": True, "c": True, "new": True}
     assert differences(wanted, current) == {"a": True, "b": False}
+
+
+def test_profiles_have_nothing_that_fire_os_refuses(data):
+    for name in PROFILES:
+        assert not data.profile(name) & fake_adb.REFUSED

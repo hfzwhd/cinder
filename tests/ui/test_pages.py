@@ -74,18 +74,18 @@ def test_profile_preview_apply_and_restore(app, tablet):
     before = tablet["packages"]
     page = app.page("debloat")
     page.profiles.set_active_name("balanced")
-    assert page.changes_label.get_label() == "36 changes"
+    assert page.changes_label.get_label() == "35 changes"
 
     page.on_review_clicked(None)
     app.wait(lambda: app.dialog is not None)
     previewed = commands(app.dialog)
-    assert len(previewed) == 36
+    assert len(previewed) == 35
     app.settle()
     assert tablet.changes == []  # nothing runs before Apply
 
     app.apply()
     assert [" ".join(["adb", *c]) for c in tablet.changes] == previewed
-    assert len(tablet.disabled) == 36
+    assert len(tablet.disabled) == 35
     assert not page.changes_bar.get_revealed()
 
     app.page("snapshots")
@@ -115,7 +115,7 @@ def test_single_app_and_protected_rows(app, tablet):
     page.profiles.set_active_name("minimal")
     page._rows["com.amazon.mp3"].set_active(False)
     assert page.profiles.get_active_name() == "custom"
-    assert page.changes_label.get_label() == "16 changes"
+    assert page.changes_label.get_label() == "15 changes"
     page.on_reset_clicked(None)
     page._rows["com.amazon.mp3"].set_active(False)
     page.on_review_clicked(None)

@@ -477,13 +477,9 @@
       "id": "com.amazon.device.metrics",
       "label": "Device Metrics",
       "category": "Telemetry",
-      "profiles": [
-        "minimal",
-        "balanced",
-        "aggressive"
-      ],
-      "protected": false,
-      "note": "Device reports to Amazon stop"
+      "profiles": [],
+      "protected": true,
+      "note": "Fire OS doesn't let it be turned off"
     },
     {
       "id": "com.amazon.dp.logger",

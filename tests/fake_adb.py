@@ -12,6 +12,8 @@ import sys
 from pathlib import Path
 
 RECORDED = Path(__file__).parent / "recorded"
+# Fire OS 7.3.3.1 on the real tablet didn't let these be turned off.
+REFUSED = {"com.amazon.device.metrics"}
 SERIAL = "FAKESERIAL"
 
 
@@ -71,6 +73,10 @@ def shell(tablet: dict, args: list[str]) -> str | None:
         case ["settings", "delete", "global", name]:
             return f"Deleted {1 if settings.pop(name, None) else 0} rows"
         case ["pm", "enable" | "disable-user" as verb, "--user", "0", package]:
+            if verb == "disable-user" and package in REFUSED:
+                return (
+                    f"Security exception: Cannot disable a protected package: {package}"
+                )
             if package == tablet["fail_on"] or package not in packages:
                 return "Error: java.lang.SecurityException: Cannot change it"
             if package != tablet["ignore"]:
