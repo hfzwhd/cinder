@@ -23,6 +23,16 @@ creative-coding library.
   APKMirror. You download them there and add them, and Cinder installs them in the
   right order, but only if Google signed them. Where the certificate fingerprint
   comes from is in [`data/play-signers.json`](data/play-signers.json).
+  Three limits come with this, and Cinder can't lift them:
+  - Fire OS makes Amazon's Parental Controls the tablet's profile owner, a role that
+    companies use to manage devices. That is probably why Google may ask for a work
+    account when you sign in, and why the Gemini app says that it doesn't support
+    work profiles. Gemini's website works.
+  - Family Link can't supervise the tablet. Fire OS only lets apps built into the
+    system do that, and here Google Play is an added app.
+  - An account supervised by Family Link can use the Play Store, but while it is on
+    the tablet, Google refuses it in Chrome. Signing in only on a website works, but
+    Family Link's website limits don't apply then.
 - **Private DNS:** send the tablet's name lookups to a server that you choose.
 
 ## Install

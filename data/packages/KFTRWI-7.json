@@ -791,8 +791,8 @@
       "label": "Parental Controls",
       "category": "System",
       "profiles": [],
-      "protected": false,
-      "note": "Parental limits stop"
+      "protected": true,
+      "note": "Fire OS uses it as the tablet's profile owner"
     },
     {
       "id": "com.amazon.platform.fdrw",

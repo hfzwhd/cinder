@@ -108,7 +108,12 @@ class AppsPage(Adw.PreferencesPage):
             )
         if installed:
             title = "Installed" if len(installed) == 4 else "Partly installed"
-            subtitle = f"{len(installed)} of 4 Google apps are on the tablet"
+            subtitle = (
+                "Family Link can't supervise this tablet, and its accounts don't "
+                "work in every Google app"
+                if len(installed) == 4
+                else f"{len(installed)} of 4 Google apps are on the tablet"
+            )
         self.play_status.set_title(title)
         self.play_status.set_subtitle(subtitle)
         self.add_button.set_sensitive(known and len(installed) < 4)

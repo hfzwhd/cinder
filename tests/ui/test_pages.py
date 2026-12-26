@@ -201,6 +201,7 @@ def test_play_install_and_remove(app, tablet, tmp_path):
     page.on_install_clicked(None)
     app.apply()
     assert set(PLAY_IDS) <= set(tablet["packages"])
+    assert "Family Link" in page.play_status.get_subtitle()
     assert [c[0] for c in tablet.changes] == ["install"] * 4
 
     app.wait(page.remove_button.get_visible)
