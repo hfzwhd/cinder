@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Cinder
+GenericName=Fire Tablet Debloater
+Comment=Debloat and tweak Amazon Fire tablets
+Exec=cinder
+Icon=io.github.hfzwhd.Cinder
+Categories=GNOME;GTK;Utility;
+Keywords=amazon;fire;tablet;adb;debloat;android;
+StartupNotify=true
+StartupWMClass=io.github.hfzwhd.Cinder

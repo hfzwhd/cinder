@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.hfzwhd.Cinder</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>Cinder</name>
+  <summary>Debloat Amazon Fire tablets</summary>
+  <description>
+    <p>
+      Cinder turns off the Amazon apps you don't want on a Fire tablet, over
+      USB, and can turn every one of them back on.
+    </p>
+    <p>This is an early version: the window opens, but it does nothing yet.</p>
+  </description>
+  <developer id="io.github.hfzwhd">
+    <name>Hfz</name>
+  </developer>
+  <launchable type="desktop-id">io.github.hfzwhd.Cinder.desktop</launchable>
+  <url type="homepage">https://github.com/hfzwhd/cinder</url>
+  <url type="bugtracker">https://github.com/hfzwhd/cinder/issues</url>
+  <content_rating type="oars-1.1"/>
+</component>

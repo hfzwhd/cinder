@@ -1,0 +1,13 @@
+#!@PYTHON@
+"""Start Cinder from the prefix it is installed in."""
+
+import sys
+from pathlib import Path
+
+# Found relative to this file, so the app still works when its prefix moves.
+pkgdatadir = Path(__file__).resolve().parent.parent / "share" / "cinder"
+sys.path.insert(0, str(pkgdatadir))
+
+from cinder.main import main  # noqa: E402
+
+sys.exit(main(sys.argv, pkgdatadir))
