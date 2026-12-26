@@ -4,8 +4,9 @@
 #   packaging/check-appimage.sh dist/Cinder-*.AppImage fedora:latest
 #
 # The app runs in the distro's plain container image. The X and Wayland servers
-# run out here, so nothing is added to the container. Needs docker, Xvfb,
-# xdotool, ImageMagick and weston. Leaves a picture in screenshots/.
+# run out here. The container only borrows this computer's fonts, because every
+# desktop has some and these images have none. Needs docker, Xvfb, xdotool,
+# ImageMagick, weston and a font. Leaves a picture in screenshots/.
 set -euo pipefail
 
 appimage=$(realpath "$1")
@@ -38,6 +39,7 @@ in_distro() {
 	docker run --user "$(id -u):$(id -g)" \
 		--env HOME=/tmp/home --env APPIMAGE_EXTRACT_AND_RUN=1 \
 		--volume "$appimage:/cinder.AppImage:ro" \
+		--volume /usr/share/fonts:/usr/share/fonts:ro \
 		"${options[@]}" "$image" "$@"
 }
 
@@ -51,6 +53,13 @@ wait_for() {
 
 running() {
 	[ "$(docker inspect -f '{{.State.Running}}' "$container")" = true ]
+}
+
+# The containers have no session bus, so that one warning is expected.
+no_warnings() {
+	! docker logs "$container" 2>&1 |
+		grep -E '(WARNING|CRITICAL|ERROR) \*\*' |
+		grep -v 'Unable to acquire session bus'
 }
 
 echo "== $image: no GTK, PyGObject or adb of its own"
@@ -78,6 +87,7 @@ in_distro --detach --name "$container" \
 wait_for xdotool search --onlyvisible --class "^$app_id\$" || fail "no window on X11"
 sleep 3
 running || fail "closed after opening on X11"
+no_warnings || fail "GTK warnings on X11"
 import -window root "screenshots/$name.png"
 colours=$(identify -format %k "screenshots/$name.png")
 [ "$colours" -gt 10 ] || fail "the window is blank ($colours colours)"
@@ -101,5 +111,6 @@ shown() {
 wait_for shown || fail "no window on Wayland"
 sleep 3
 running || fail "closed after opening on Wayland"
+no_warnings || fail "GTK warnings on Wayland"
 
 echo "PASS ($image)"
