@@ -1,7 +1,4 @@
-"""Builds and installs Cinder with Meson, then runs the installed copy.
-
-These need a display. Without a desktop, run them with xvfb-run.
-"""
+"""Runs the installed program itself. Needs a display, such as xvfb-run gives."""
 
 import os
 import subprocess
@@ -16,26 +13,20 @@ APP_ID = "io.github.hfzwhd.Cinder"
 ROOT = Path(__file__).parents[2]
 
 
-@pytest.fixture(scope="session")
-def cinder(tmp_path_factory):
-    build = tmp_path_factory.mktemp("build")
-    prefix = tmp_path_factory.mktemp("prefix")
-    subprocess.run(["meson", "setup", f"--prefix={prefix}", build, ROOT], check=True)
-    subprocess.run(["meson", "install", "-C", build], check=True)
-    return prefix / "bin" / "cinder"
-
-
-def test_version_option_needs_no_display(cinder):
+def test_version_option_needs_no_display(prefix):
     env = {k: v for k, v in os.environ.items() if "DISPLAY" not in k}
 
-    result = subprocess.run([cinder, "--version"], env=env, capture_output=True)
+    result = subprocess.run(
+        [prefix / "bin" / "cinder", "--version"], env=env, capture_output=True
+    )
 
     version = (ROOT / "VERSION").read_text().strip()
     assert f"Cinder {version}" in result.stdout.decode()
 
 
-def test_window_opens_with_the_app_id(cinder):
-    app = subprocess.Popen([cinder])
+@pytest.mark.usefixtures("tablet")
+def test_window_opens_with_the_app_id(prefix):
+    app = subprocess.Popen([prefix / "bin" / "cinder"])
     try:
         deadline = time.monotonic() + 20
         while time.monotonic() < deadline:

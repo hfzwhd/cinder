@@ -1,0 +1,5 @@
+/* A failed command has to stand out from a banner that only informs. */
+banner.failure > revealer > widget {
+  background-color: var(--error-bg-color);
+  color: var(--error-fg-color);
+}

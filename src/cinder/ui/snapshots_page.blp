@@ -1,0 +1,26 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $CinderSnapshotsPage: Adw.Bin {
+  child: Gtk.Stack stack {
+    Gtk.StackPage {
+      name: "empty";
+
+      child: Adw.StatusPage {
+        icon-name: "document-open-recent-symbolic";
+        title: "No Snapshots Yet";
+        description: "Cinder saves one each time, right before it changes the tablet.";
+      };
+    }
+
+    Gtk.StackPage {
+      name: "list";
+
+      child: Adw.PreferencesPage {
+        Adw.PreferencesGroup group {
+          description: "Restoring puts every app and setting back to how it was at that moment. It doesn't add or remove Google Play.";
+        }
+      };
+    }
+  };
+}

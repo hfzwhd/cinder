@@ -19,8 +19,9 @@ def test_host_names(host):
 def test_not_host_names(host):
     assert not is_hostname(host)
     with pytest.raises(ValueError, match="not a host name"):
-        dns_settings(host)
+        dns_settings("hostname", host)
 
 
-def test_automatic():
-    assert dns_settings(None) == {"private_dns_mode": "opportunistic"}
+def test_modes_without_a_host():
+    assert dns_settings("opportunistic") == {"private_dns_mode": "opportunistic"}
+    assert dns_settings("off") == {"private_dns_mode": "off"}

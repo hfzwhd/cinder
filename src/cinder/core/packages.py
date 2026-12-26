@@ -16,7 +16,23 @@ CATEGORIES = ("Store", "Media", "Alexa", "Telemetry", "System")
 # protected on every tablet, on top of what its data file protects.
 ALWAYS_PROTECTED = frozenset(
     {
+        "amazon.fireos",
+        "amazon.jackson19",
         "android",
+        "android.amazon.perm",
+        "android.ext.services",
+        "android.ext.shared",
+        "com.amazon.dcp",
+        "com.amazon.firelauncher",
+        "com.amazon.frameworksettings",
+        "com.amazon.identity.auth.device.authorization",
+        "com.amazon.imp",
+        "com.amazon.platform",
+        "com.amazon.pm",
+        "com.amazon.webview.chromium",
+        "com.android.bluetooth",
+        "com.android.defcontainer",
+        "com.android.externalstorage",
         "com.android.inputdevices",
         "com.android.keychain",
         "com.android.packageinstaller",
@@ -31,7 +47,6 @@ ALWAYS_PROTECTED = frozenset(
         "com.android.shell",
         "com.android.systemui",
         "com.android.webview",
-        "com.amazon.webview.chromium",
     }
 )
 

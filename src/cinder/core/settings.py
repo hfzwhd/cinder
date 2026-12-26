@@ -30,13 +30,13 @@ def read_settings(adb: Adb, serial: str) -> dict[str, str | None]:
     return values
 
 
-def dns_settings(host: str | None) -> dict[str, str | None]:
-    """The settings for a private DNS host, or for Android's own choice."""
-    if host is None:
-        return {DNS_MODE: "opportunistic"}
-    if not is_hostname(host):
+def dns_settings(mode: str, host: str = "") -> dict[str, str | None]:
+    """What to set for "opportunistic" (automatic), "off", or "hostname"."""
+    if mode in ("opportunistic", "off"):
+        return {DNS_MODE: mode}
+    if mode != "hostname" or not is_hostname(host):
         raise ValueError(f"{host!r} is not a host name")
-    return {DNS_HOST: host, DNS_MODE: "hostname"}
+    return {DNS_HOST: host, DNS_MODE: mode}
 
 
 def settings_differences(

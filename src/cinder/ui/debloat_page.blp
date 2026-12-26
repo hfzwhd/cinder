@@ -1,0 +1,71 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $CinderDebloatPage: Adw.Bin {
+  child: Adw.ToolbarView {
+    bottom-bar-style: raised;
+
+    [top]
+    Adw.Banner unsupported {
+      title: "There is no tested list for this tablet. Turning off the wrong app can stop it from starting.";
+    }
+
+    [bottom]
+    Gtk.ActionBar changes_bar {
+      revealed: false;
+
+      [start]
+      Gtk.Label changes_label {
+        margin-start: 6;
+      }
+
+      [end]
+      Gtk.Button {
+        label: "Review Changes";
+        clicked => $on_review_clicked();
+
+        styles [
+          "suggested-action",
+        ]
+      }
+
+      [end]
+      Gtk.Button {
+        label: "Reset";
+        clicked => $on_reset_clicked();
+      }
+    }
+
+    content: Adw.PreferencesPage page {
+      Adw.PreferencesGroup profile_group {
+        title: "Profile";
+        description: "A profile picks what to turn off. You can still change single apps below.";
+
+        Adw.ToggleGroup profiles {
+          homogeneous: true;
+          notify::active-name => $on_profile_changed();
+
+          Adw.Toggle {
+            name: "custom";
+            label: "Custom";
+          }
+
+          Adw.Toggle {
+            name: "minimal";
+            label: "Minimal";
+          }
+
+          Adw.Toggle {
+            name: "balanced";
+            label: "Balanced";
+          }
+
+          Adw.Toggle {
+            name: "aggressive";
+            label: "Aggressive";
+          }
+        }
+      }
+    };
+  };
+}

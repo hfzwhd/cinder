@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
   <gresource prefix="/io/github/hfzwhd/Cinder">
+    <file preprocess="xml-stripblanks">apps_page.ui</file>
+    <file preprocess="xml-stripblanks">batch_dialog.ui</file>
+    <file preprocess="xml-stripblanks">debloat_page.ui</file>
+    <file preprocess="xml-stripblanks">device_page.ui</file>
+    <file preprocess="xml-stripblanks">log_page.ui</file>
+    <file preprocess="xml-stripblanks">snapshots_page.ui</file>
     <file preprocess="xml-stripblanks">window.ui</file>
+    <file>style.css</file>
+  </gresource>
+  <gresource prefix="/io/github/hfzwhd/Cinder/icons/scalable/actions">
+    <file preprocess="xml-stripblanks">changes-prevent-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">channel-secure-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">dialog-warning-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">document-open-recent-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">edit-clear-all-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">object-select-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">tablet-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">user-trash-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">utilities-terminal-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">view-app-grid-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">view-refresh-symbolic.svg</file>
   </gresource>
 </gresources>

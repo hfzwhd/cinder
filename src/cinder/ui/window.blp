@@ -3,13 +3,93 @@ using Adw 1;
 
 template $CinderWindow: Adw.ApplicationWindow {
   title: "Cinder";
-  default-width: 900;
-  default-height: 600;
+  default-width: 960;
+  default-height: 680;
   width-request: 360;
   height-request: 294;
 
-  content: Adw.ToolbarView {
-    [top]
-    Adw.HeaderBar {}
+  Adw.Breakpoint {
+    condition ("max-width: 640sp")
+
+    setters {
+      split_view.collapsed: true;
+    }
+  }
+
+  content: Adw.ToastOverlay toasts {
+    Adw.NavigationSplitView split_view {
+      min-sidebar-width: 180;
+      max-sidebar-width: 220;
+
+      sidebar: Adw.NavigationPage {
+        title: "Cinder";
+
+        child: Adw.ToolbarView {
+          [top]
+          Adw.HeaderBar {}
+
+          content: Gtk.ScrolledWindow {
+            hscrollbar-policy: never;
+
+            Gtk.ListBox sidebar {
+              row-activated => $on_row_activated();
+
+              styles [
+                "navigation-sidebar",
+              ]
+            }
+          };
+        };
+      };
+
+      content: Adw.NavigationPage content_page {
+        title: "Device";
+
+        child: Adw.ToolbarView {
+          [top]
+          Adw.HeaderBar {
+            title-widget: Adw.WindowTitle heading {
+              title: "Device";
+            };
+
+            [end]
+            Gtk.Button {
+              icon-name: "view-refresh-symbolic";
+              tooltip-text: "Refresh";
+              action-name: "win.refresh";
+            }
+          }
+
+          [top]
+          Adw.Banner failure {
+            button-label: "Restore…";
+            button-clicked => $on_restore_clicked();
+
+            styles [
+              "failure",
+            ]
+          }
+
+          content: Gtk.Stack stack {
+            Gtk.StackPage {
+              name: "status";
+
+              child: Adw.StatusPage status {
+                child: Gtk.Button status_button {
+                  halign: center;
+                  visible: false;
+                  clicked => $on_status_clicked();
+
+                  styles [
+                    "pill",
+                    "suggested-action",
+                  ]
+                };
+              };
+            }
+          };
+        };
+      };
+    }
   };
 }

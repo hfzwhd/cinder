@@ -1,0 +1,107 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $CinderBatchDialog: Adw.Dialog {
+  content-width: 620;
+  content-height: 520;
+  default-widget: apply_button;
+
+  child: Adw.ToolbarView {
+    [top]
+    Adw.HeaderBar {
+      show-start-title-buttons: false;
+      show-end-title-buttons: false;
+
+      [start]
+      Gtk.Button cancel_button {
+        label: "Cancel";
+        clicked => $on_cancel_clicked();
+      }
+
+      [end]
+      Gtk.Button apply_button {
+        label: "Apply";
+        clicked => $on_apply_clicked();
+
+        styles [
+          "suggested-action",
+        ]
+      }
+    }
+
+    content: Gtk.Stack stack {
+      Gtk.StackPage {
+        name: "preview";
+
+        child: Gtk.Box {
+          orientation: vertical;
+          spacing: 12;
+          margin-top: 6;
+          margin-bottom: 18;
+          margin-start: 18;
+          margin-end: 18;
+
+          Gtk.Label summary {
+            wrap: true;
+            xalign: 0;
+          }
+
+          Gtk.ScrolledWindow {
+            vexpand: true;
+
+            styles [
+              "card",
+            ]
+
+            Gtk.TextView commands {
+              editable: false;
+              cursor-visible: false;
+              monospace: true;
+              wrap-mode: word_char;
+              top-margin: 12;
+              bottom-margin: 12;
+              left-margin: 12;
+              right-margin: 12;
+
+              accessibility {
+                label: "Commands to run";
+              }
+            }
+          }
+        };
+      }
+
+      Gtk.StackPage {
+        name: "progress";
+
+        child: Gtk.Box {
+          orientation: vertical;
+          spacing: 18;
+          valign: center;
+          margin-start: 48;
+          margin-end: 48;
+
+          Gtk.Label progress_label {
+            wrap: true;
+            justify: center;
+            label: "Saving a snapshot…";
+
+            styles [
+              "title-4",
+            ]
+          }
+
+          Gtk.ProgressBar progress {}
+
+          Gtk.Label {
+            label: "Keep the tablet plugged in.";
+
+            styles [
+              "dim-label",
+            ]
+          }
+        };
+      }
+    };
+  };
+}

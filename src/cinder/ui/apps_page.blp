@@ -1,0 +1,74 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $CinderAppsPage: Adw.PreferencesPage {
+  Adw.PreferencesGroup play_group {
+    title: "Google Play";
+    description: "Download these four files, then add them here. Cinder only accepts files that Google signed. Take out any microSD card first.";
+
+    [header-suffix]
+    Gtk.Button add_button {
+      label: "Add Files…";
+      valign: center;
+      clicked => $on_add_clicked();
+    }
+  }
+
+  Adw.PreferencesGroup {
+    Adw.ActionRow play_status {
+      [suffix]
+      Gtk.Button remove_button {
+        label: "Remove…";
+        valign: center;
+        clicked => $on_remove_clicked();
+
+        styles [
+          "destructive-action",
+        ]
+      }
+
+      [suffix]
+      Gtk.Button install_button {
+        label: "Install…";
+        valign: center;
+        clicked => $on_install_clicked();
+
+        styles [
+          "suggested-action",
+        ]
+      }
+    }
+  }
+
+  Adw.PreferencesGroup dns_group {
+    title: "Private DNS";
+    description: "Sends all name lookups on the tablet to a server that you choose, for example one that blocks ads.";
+
+    [header-suffix]
+    Gtk.Button dns_button {
+      label: "Review Change";
+      valign: center;
+      sensitive: false;
+      clicked => $on_dns_clicked();
+    }
+
+    Adw.ComboRow dns_mode {
+      title: "Mode";
+      notify::selected => $on_dns_changed();
+
+      model: Gtk.StringList {
+        strings [
+          "Automatic",
+          "Off",
+          "My own server",
+        ]
+      };
+    }
+
+    Adw.EntryRow dns_host {
+      title: "Server name, such as dns.example.com";
+      input-purpose: url;
+      changed => $on_dns_changed();
+    }
+  }
+}

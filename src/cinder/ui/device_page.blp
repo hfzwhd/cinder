@@ -1,0 +1,69 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $CinderDevicePage: Adw.PreferencesPage {
+  Adw.PreferencesGroup {
+    title: "Tablet";
+
+    Adw.ActionRow model {
+      title: "Model";
+
+      styles [
+        "property",
+      ]
+    }
+
+    Adw.ActionRow fire_os {
+      title: "Fire OS version";
+
+      styles [
+        "property",
+      ]
+    }
+
+    Adw.ActionRow serial {
+      title: "Serial number";
+      subtitle-selectable: true;
+
+      styles [
+        "property",
+      ]
+    }
+
+    Adw.ActionRow supported {
+      title: "Debloat profiles";
+
+      styles [
+        "property",
+      ]
+    }
+  }
+
+  Adw.PreferencesGroup {
+    title: "Condition";
+
+    Adw.ActionRow battery {
+      title: "Battery";
+
+      styles [
+        "property",
+      ]
+    }
+
+    Adw.ActionRow storage {
+      title: "Storage";
+
+      styles [
+        "property",
+      ]
+    }
+
+    Adw.ActionRow packages {
+      title: "Apps and services";
+
+      styles [
+        "property",
+      ]
+    }
+  }
+}

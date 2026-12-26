@@ -175,7 +175,7 @@ def test_restore_does_not_turn_off_a_protected_package(setup, tablet):
 
 
 def test_private_dns_and_restore(setup, tablet):
-    changes = dns_settings("dns.example.com")
+    changes = dns_settings("hostname", "dns.example.com")
     outcome = setup.run(Batch("Private DNS", settings_steps(changes)))
     assert outcome.succeeded
     assert tablet["settings"] == {

@@ -1,0 +1,40 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $CinderLogPage: Adw.Bin {
+  child: Adw.ToolbarView {
+    bottom-bar-style: raised;
+
+    [bottom]
+    Gtk.ActionBar {
+      [end]
+      Gtk.Button {
+        label: "Open Log File";
+        clicked => $on_open_clicked();
+      }
+
+      [end]
+      Gtk.Button {
+        label: "Copy";
+        clicked => $on_copy_clicked();
+      }
+    }
+
+    content: Gtk.ScrolledWindow scroller {
+      Gtk.TextView view {
+        editable: false;
+        cursor-visible: false;
+        monospace: true;
+        wrap-mode: word_char;
+        top-margin: 12;
+        bottom-margin: 12;
+        left-margin: 12;
+        right-margin: 12;
+
+        accessibility {
+          label: "Command log";
+        }
+      }
+    };
+  };
+}
