@@ -75,7 +75,7 @@ export DISPLAY
 in_distro --detach --name "$container" \
 	--env DISPLAY --env GDK_BACKEND=x11 \
 	--volume /tmp/.X11-unix:/tmp/.X11-unix -- /cinder.AppImage >/dev/null
-wait_for xdotool search --onlyvisible --name '^Cinder$' || fail "no window on X11"
+wait_for xdotool search --onlyvisible --class "^$app_id\$" || fail "no window on X11"
 sleep 3
 running || fail "closed after opening on X11"
 import -window root "screenshots/$name.png"

@@ -12,6 +12,7 @@ import pytest
 
 pytest.importorskip("gi")
 
+APP_ID = "io.github.hfzwhd.Cinder"
 ROOT = Path(__file__).parents[2]
 
 
@@ -33,13 +34,13 @@ def test_version_option_needs_no_display(cinder):
     assert f"Cinder {version}" in result.stdout.decode()
 
 
-def test_window_opens(cinder):
+def test_window_opens_with_the_app_id(cinder):
     app = subprocess.Popen([cinder])
     try:
         deadline = time.monotonic() + 20
         while time.monotonic() < deadline:
             assert app.poll() is None, "Cinder closed before its window opened"
-            search = ["xdotool", "search", "--onlyvisible", "--name", "^Cinder$"]
+            search = ["xdotool", "search", "--onlyvisible", "--class", f"^{APP_ID}$"]
             if subprocess.run(search, capture_output=True).returncode == 0:
                 return
             time.sleep(0.2)

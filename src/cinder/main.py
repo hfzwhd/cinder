@@ -59,6 +59,9 @@ class Application(Adw.Application):
 
 
 def main(argv: list[str], pkgdatadir: Path) -> int:
+    # Desktops match a window to its icon by this name.
+    GLib.set_prgname(APP_ID)
+
     resource = Gio.Resource.load(str(pkgdatadir / "cinder.gresource"))
     Gio.resources_register(resource)
     version = (pkgdatadir / "VERSION").read_text().strip()
