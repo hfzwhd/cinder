@@ -74,18 +74,18 @@ def test_profile_preview_apply_and_restore(app, tablet):
     before = tablet["packages"]
     page = app.page("debloat")
     page.profiles.set_active_name("balanced")
-    assert page.changes_label.get_label() == "28 changes"
+    assert page.changes_label.get_label() == "27 changes"
 
     page.on_review_clicked(None)
     app.wait(lambda: app.dialog is not None)
     previewed = commands(app.dialog)
-    assert len(previewed) == 28
+    assert len(previewed) == 27
     app.settle()
     assert tablet.changes == []  # nothing runs before Apply
 
     app.apply()
     assert [" ".join(["adb", *c]) for c in tablet.changes] == previewed
-    assert len(tablet.disabled) == 28
+    assert len(tablet.disabled) == 27
     assert not page.changes_bar.get_revealed()
 
     app.page("snapshots")

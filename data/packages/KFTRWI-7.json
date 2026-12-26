@@ -385,12 +385,9 @@
       "id": "com.amazon.alexa.multimodal.gemini",
       "label": "Alexa Show Mode",
       "category": "Alexa",
-      "profiles": [
-        "balanced",
-        "aggressive"
-      ],
+      "profiles": [],
       "protected": false,
-      "note": "Alexa's full-screen display stops"
+      "note": "Fire OS turns it on again when the tablet restarts"
     },
     {
       "id": "com.amazon.comms.kids",
